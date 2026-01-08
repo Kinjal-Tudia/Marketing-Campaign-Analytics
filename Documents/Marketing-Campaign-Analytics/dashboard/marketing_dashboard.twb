@@ -1,0 +1,785 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.25.1210.1815                               -->
+<workbook original-version='18.1' source-build='2025.3.1 (20253.25.1210.1815)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='marketing_campaign' inline='true' name='federated.02tqgke1ykrx1112c4nen1kysfmh' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='marketing_campaign' name='textscan.0xaorf410xeoef1e1taxu0vhmjxx'>
+            <connection class='textscan' directory='C:/Users/DELL/Documents/Marketing-Campaign-Analytics/data' filename='marketing_campaign.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0xaorf410xeoef1e1taxu0vhmjxx' name='marketing_campaign.csv' table='[marketing_campaign#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='campaign_id' ordinal='0' />
+            <column datatype='string' name='campaign_type' ordinal='1' />
+            <column datatype='string' name='channel' ordinal='2' />
+            <column datatype='integer' name='impressions' ordinal='3' />
+            <column datatype='integer' name='clicks' ordinal='4' />
+            <column datatype='integer' name='conversions' ordinal='5' />
+            <column datatype='integer' name='cost' ordinal='6' />
+            <column datatype='integer' name='revenue' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[marketing_campaign.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>campaign_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[campaign_id]</local-name>
+            <parent-name>[marketing_campaign.csv]</parent-name>
+            <remote-alias>campaign_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>campaign_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[campaign_type]</local-name>
+            <parent-name>[marketing_campaign.csv]</parent-name>
+            <remote-alias>campaign_type</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>channel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[channel]</local-name>
+            <parent-name>[marketing_campaign.csv]</parent-name>
+            <remote-alias>channel</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>impressions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[impressions]</local-name>
+            <parent-name>[marketing_campaign.csv]</parent-name>
+            <remote-alias>impressions</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>clicks</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[clicks]</local-name>
+            <parent-name>[marketing_campaign.csv]</parent-name>
+            <remote-alias>clicks</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>conversions</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[conversions]</local-name>
+            <parent-name>[marketing_campaign.csv]</parent-name>
+            <remote-alias>conversions</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cost</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[cost]</local-name>
+            <parent-name>[marketing_campaign.csv]</parent-name>
+            <remote-alias>cost</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>revenue</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[revenue]</local-name>
+            <parent-name>[marketing_campaign.csv]</parent-name>
+            <remote-alias>revenue</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='ROI' datatype='real' name='[Calculation_1172929649811458]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='(SUM([revenue]) - SUM([cost])) / SUM([cost])' />
+      </column>
+      <column caption='marketing_campaign.csv' datatype='table' name='[__tableau_internal_object_id__].[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]' role='measure' type='quantitative' />
+      <column caption='Campaign Id' datatype='integer' name='[campaign_id]' role='dimension' type='ordinal' />
+      <column caption='Campaign Type' datatype='string' name='[campaign_type]' role='dimension' type='nominal' />
+      <column caption='Channel' datatype='string' name='[channel]' role='dimension' type='nominal' />
+      <column caption='Clicks' datatype='integer' name='[clicks]' role='measure' type='quantitative' />
+      <column caption='Conversions' datatype='integer' name='[conversions]' role='measure' type='quantitative' />
+      <column caption='Cost' datatype='integer' name='[cost]' role='measure' type='quantitative' />
+      <column caption='Impressions' datatype='integer' name='[impressions]' role='measure' type='quantitative' />
+      <column caption='Revenue' datatype='integer' name='[revenue]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/DELL/AppData/Local/Temp/TableauTemp/#TableauTemp_1wn236z0sj674z17a1jy11s9eitg.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='01/08/2026 08:56:12 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>campaign_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[campaign_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>campaign_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>marketing_campaign.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>300</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>campaign_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[campaign_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>campaign_type</remote-alias>
+              <ordinal>1</ordinal>
+              <family>marketing_campaign.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>channel</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[channel]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>channel</remote-alias>
+              <ordinal>2</ordinal>
+              <family>marketing_campaign.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>impressions</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[impressions]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>impressions</remote-alias>
+              <ordinal>3</ordinal>
+              <family>marketing_campaign.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>300</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>clicks</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[clicks]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>clicks</remote-alias>
+              <ordinal>4</ordinal>
+              <family>marketing_campaign.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>298</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>conversions</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[conversions]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>conversions</remote-alias>
+              <ordinal>5</ordinal>
+              <family>marketing_campaign.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>266</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cost</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[cost]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cost</remote-alias>
+              <ordinal>6</ordinal>
+              <family>marketing_campaign.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>300</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>revenue</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[revenue]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>revenue</remote-alias>
+              <ordinal>7</ordinal>
+              <family>marketing_campaign.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>300</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='marketing_campaign.csv' id='marketing_campaign.csv_6A2D99086E384FB7AFB5AE6B12309CA7'>
+            <properties context=''>
+              <relation connection='textscan.0xaorf410xeoef1e1taxu0vhmjxx' name='marketing_campaign.csv' table='[marketing_campaign#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='campaign_id' ordinal='0' />
+                  <column datatype='string' name='campaign_type' ordinal='1' />
+                  <column datatype='string' name='channel' ordinal='2' />
+                  <column datatype='integer' name='impressions' ordinal='3' />
+                  <column datatype='integer' name='clicks' ordinal='4' />
+                  <column datatype='integer' name='conversions' ordinal='5' />
+                  <column datatype='integer' name='cost' ordinal='6' />
+                  <column datatype='integer' name='revenue' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='KPI Cost'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='marketing_campaign' name='federated.02tqgke1ykrx1112c4nen1kysfmh' />
+          </datasources>
+          <datasource-dependencies datasource='federated.02tqgke1ykrx1112c4nen1kysfmh'>
+            <column caption='Cost' datatype='integer' name='[cost]' role='measure' type='quantitative' />
+            <column-instance column='[cost]' derivation='Sum' name='[sum:cost:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.02tqgke1ykrx1112c4nen1kysfmh].[sum:cost:qk]' value='c&quot;₹ &quot;#,##0.00;&quot;₹ &quot;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <lod column='[federated.02tqgke1ykrx1112c4nen1kysfmh].[sum:cost:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{BECE6D22-D831-4005-A910-532C565A4B72}' />
+    </worksheet>
+    <worksheet name='KPI ROI'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='marketing_campaign' name='federated.02tqgke1ykrx1112c4nen1kysfmh' />
+          </datasources>
+          <datasource-dependencies datasource='federated.02tqgke1ykrx1112c4nen1kysfmh'>
+            <column caption='ROI' datatype='real' name='[Calculation_1172929649811458]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='(SUM([revenue]) - SUM([cost])) / SUM([cost])' />
+            </column>
+            <column caption='Cost' datatype='integer' name='[cost]' role='measure' type='quantitative' />
+            <column caption='Revenue' datatype='integer' name='[revenue]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1172929649811458]' derivation='User' name='[usr:Calculation_1172929649811458:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.02tqgke1ykrx1112c4nen1kysfmh].[usr:Calculation_1172929649811458:qk]' value='p0.0%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <lod column='[federated.02tqgke1ykrx1112c4nen1kysfmh].[usr:Calculation_1172929649811458:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{FD479E84-4166-484F-B8AE-B3CED8CFFB8B}' />
+    </worksheet>
+    <worksheet name='KPI Revenue'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='marketing_campaign' name='federated.02tqgke1ykrx1112c4nen1kysfmh' />
+          </datasources>
+          <datasource-dependencies datasource='federated.02tqgke1ykrx1112c4nen1kysfmh'>
+            <column caption='Revenue' datatype='integer' name='[revenue]' role='measure' type='quantitative' />
+            <column-instance column='[revenue]' derivation='Sum' name='[sum:revenue:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.02tqgke1ykrx1112c4nen1kysfmh].[sum:revenue:qk]' value='c&quot;₹ &quot;#,##0.00;&quot;₹ &quot;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.02tqgke1ykrx1112c4nen1kysfmh].[sum:revenue:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{4BCEDC31-654A-40F5-A55C-3DAA1EC1F3D8}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97858' id='3' name='KPI Revenue' w='48769' x='50000' y='1071'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='97858' id='5' name='KPI ROI' w='24385' x='1231' y='1071'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='97858' id='6' name='KPI Cost' w='24384' x='25616' y='1071'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='900' minheight='900' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97858' id='7' param='vert' type-v2='layout-flow' w='97538' x='1231' y='1071'>
+                <zone fixed-size='280' h='97858' id='5' is-fixed='true' name='KPI ROI' w='24385' x='1231' y='1071'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='97858' id='6' is-fixed='true' name='KPI Cost' w='24384' x='25616' y='1071'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='97858' id='3' is-fixed='true' name='KPI Revenue' w='48769' x='50000' y='1071'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{101BAEAD-651E-4C96-AEB3-92E98EFEDE6E}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' name='KPI Revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+          <strip size='160'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C01587F5-CC75-48BB-868E-C67CF224E010}' />
+    </window>
+    <window class='worksheet' name='KPI ROI'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+          <strip size='160'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{72B11934-C157-4392-A42D-BA922678B141}' />
+    </window>
+    <window class='worksheet' name='KPI Cost'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AABC983A-BC26-4EFB-B5B3-367C163554E7}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='KPI Cost' />
+        <viewpoint name='KPI ROI' />
+        <viewpoint name='KPI Revenue' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{B7074424-AD3F-423C-A1CD-723082A2F88C}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      BQsWyB5AMcpeCf78IWuadtXXQi2apmlKHAJd64sbu2z4alPmXSAhRiMBCKVJAEJpEoBQmgQg
+      lCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJp
+      EoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYB
+      CKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQ
+      mgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJ
+      AEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQg
+      lCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJp
+      EoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYB
+      CKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQ
+      mgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJAEJpEoBQmgQglCYBCKVJ
+      AEJpEoBQmgQglCYBCKVJAEJpEoBQ2v8C9KF4zTaWyQoAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='24' name='KPI Cost' width='64'>
+      iVBORw0KGgoAAAANSUhEUgAAAEAAAAAYCAYAAABKtPtEAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAC3klEQVRYhe2WO0grWxSGvyvKzIgaEZmEQdLbiY8gaJFCG0ubgOADSyvRImInJI2I2Ah2
+      lhJtjFj7iIiCoFNIhAQUgkxQJFHITAxG9ykOZ+6VnON5cGQGbn6YYq+19l7//Ky1WP8IIQT/
+      Y9Q4TcBpVAVwmoDTqArgNAGnURXAaQJOoyqA0wScRlUApwn8CS4uLkin03/lLVcKsL29zezs
+      LOVy+bv+WCzG/v7+X8nlOgHK5TKJRIK7uzsMw/j0fK4TwDAMHh4eUFUVXdc/PV/tp2f4TZyf
+      n9PW1kYgEODw8JChoSFqa79PM5/Pc3BwwM3NDb29vfT09FBXV1cR9/LywtXVFbe3tzQ0NNDd
+      3U19fT3gsgr4Vv7BYJDOzs4P22BnZ4exsTGSySSyLLO8vMz4+DjZbPZdXCqVIhQKEYlEOD09
+      JRaLMTw8TDKZ/BogXIRUKiVGRkZENpsVz8/PYmpqSsTj8Yq4cDgsFhYWRLFYtG3FYlGEw2ER
+      jUbF6+urEEKIXC4nRkdHxfr6um0TQgjLsoRpmkIIIVxTAaVSiZWVFUKhED6fD0mSmJ6eZmNj
+      g0wmUxHv8/mQZdk+y7LMzMwMuq5zeXkJwOrqKv39/UxMTFBT8++vKopit4BrZkAmkyGVSpFO
+      p1lbW7Ptj4+P6LqO3+//6RuSJNHU1GSfC4UCqqp+eMc1ApydndHe3s7c3Ny7oRePx386DL/h
+      6ekJy7Jobm4GQFVVCoXCh3dc0QKlUonj42MGBgbQNA1VVe0vGAxiGMYv7QRHR0e0trbi9XoB
+      6OrqQtd18vn8D++4QoBMJkMul6Ojo6PC5/f7aWlpqdgJ/rslvr29kUgk2NzcZHJyEkmSAAgE
+      AjQ2NrK0tIRlWXbs9fU19/f3gEta4OTkBE3T0DStwidJEn19fezt7dltIMsyu7u7bG1toSgK
+      pmni8XiYn59/J6KiKESjUSKRCIODg3g8HkzTxOv1sri4CMAXAXDf03TwXmkAAAAASUVORK5C
+      YII=
+    </thumbnail>
+    <thumbnail height='24' name='KPI ROI' width='64'>
+      iVBORw0KGgoAAAANSUhEUgAAAEAAAAAYCAYAAABKtPtEAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAC3klEQVRYhe2WO0grWxSGvyvKzIgaEZmEQdLbiY8gaJFCG0ubgOADSyvRImInJI2I2Ah2
+      lhJtjFj7iIiCoFNIhAQUgkxQJFHITAxG9ykOZ+6VnON5cGQGbn6YYq+19l7//Ky1WP8IIQT/
+      Y9Q4TcBpVAVwmoDTqArgNAGnURXAaQJOoyqA0wScRlUApwn8CS4uLkin03/lLVcKsL29zezs
+      LOVy+bv+WCzG/v7+X8nlOgHK5TKJRIK7uzsMw/j0fK4TwDAMHh4eUFUVXdc/PV/tp2f4TZyf
+      n9PW1kYgEODw8JChoSFqa79PM5/Pc3BwwM3NDb29vfT09FBXV1cR9/LywtXVFbe3tzQ0NNDd
+      3U19fT3gsgr4Vv7BYJDOzs4P22BnZ4exsTGSySSyLLO8vMz4+DjZbPZdXCqVIhQKEYlEOD09
+      JRaLMTw8TDKZ/BogXIRUKiVGRkZENpsVz8/PYmpqSsTj8Yq4cDgsFhYWRLFYtG3FYlGEw2ER
+      jUbF6+urEEKIXC4nRkdHxfr6um0TQgjLsoRpmkIIIVxTAaVSiZWVFUKhED6fD0mSmJ6eZmNj
+      g0wmUxHv8/mQZdk+y7LMzMwMuq5zeXkJwOrqKv39/UxMTFBT8++vKopit4BrZkAmkyGVSpFO
+      p1lbW7Ptj4+P6LqO3+//6RuSJNHU1GSfC4UCqqp+eMc1ApydndHe3s7c3Ny7oRePx386DL/h
+      6ekJy7Jobm4GQFVVCoXCh3dc0QKlUonj42MGBgbQNA1VVe0vGAxiGMYv7QRHR0e0trbi9XoB
+      6OrqQtd18vn8D++4QoBMJkMul6Ojo6PC5/f7aWlpqdgJ/rslvr29kUgk2NzcZHJyEkmSAAgE
+      AjQ2NrK0tIRlWXbs9fU19/f3gEta4OTkBE3T0DStwidJEn19fezt7dltIMsyu7u7bG1toSgK
+      pmni8XiYn59/J6KiKESjUSKRCIODg3g8HkzTxOv1sri4CMAXAXDf03TwXmkAAAAASUVORK5C
+      YII=
+    </thumbnail>
+    <thumbnail height='29' name='KPI Revenue' width='164'>
+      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
+      /SW/8aEBMQAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
